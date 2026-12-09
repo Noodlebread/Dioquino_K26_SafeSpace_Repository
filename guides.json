@@ -1,0 +1,49 @@
+[ {
+  "id" : "5f5e28e1-78fb-4d34-bee4-d89bd0826299",
+  "title" : "Lorem Septum",
+  "subtitle" : "Loren Septum",
+  "body" : "Loren Septum",
+  "category" : "Guides",
+  "status" : "Published",
+  "audioPath" : null
+}, {
+  "id" : "e8435cd7-9729-4815-b3a7-c9a4bed4fcae",
+  "title" : "Audio Example",
+  "subtitle" : "",
+  "body" : "Audio Body",
+  "category" : "Audio",
+  "status" : "Published",
+  "audioPath" : "audio/b0e7d13c-f3a4-4df8-aa04-e5d6d58c8225.mp3"
+}, {
+  "id" : "fea84483-be20-4254-93c3-c6d283bebcd2",
+  "title" : "Hotline Example",
+  "subtitle" : "09774567891",
+  "body" : "Hotline Body",
+  "category" : "Hotlines",
+  "status" : "Published",
+  "audioPath" : null
+}, {
+  "id" : "2a96ffb1-cc58-48cf-9a99-ace79f293399",
+  "title" : "Example",
+  "subtitle" : "",
+  "body" : "Example",
+  "category" : "Audio",
+  "status" : "Published",
+  "audioPath" : "audio/da0ad565-7bae-40c2-84ee-0677e8a41c03.mp3"
+}, {
+  "id" : "a4c3f430-9d58-4fc7-9747-a9511bc04918",
+  "title" : "Example Guide",
+  "subtitle" : "Example",
+  "body" : "Body Example",
+  "category" : "Guides",
+  "status" : "Published",
+  "audioPath" : null
+}, {
+  "id" : "dfbb5c4f-7114-48da-aad3-6a2833e285f6",
+  "title" : "Audio Title",
+  "subtitle" : "",
+  "body" : "bODY",
+  "category" : "Audio",
+  "status" : "Published",
+  "audioPath" : "audio/fcfbe99d-ae64-4147-b0f8-6015e773a5b2.mp3"
+} ]

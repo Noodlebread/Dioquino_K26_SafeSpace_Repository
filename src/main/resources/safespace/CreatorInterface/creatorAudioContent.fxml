@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="402.0" prefWidth="376.0" spacing="20.0" style="-fx-background-color: #FFFFFF;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="safespace.PostManagement.AudioPostController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <AnchorPane prefHeight="505.0" prefWidth="336.0">
+      <children>
+         <Button layoutX="258.0" layoutY="352.0" mnemonicParsing="false" onAction="#handleSave" prefHeight="31.0" prefWidth="64.0" stylesheets="@../../stylesheets/CreatePostHighlight.css" text="Submit">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Button>
+         <TextField fx:id="titleField" layoutY="34.0" prefHeight="25.0" prefWidth="272.0" promptText="Title" />
+         <Button layoutX="185.0" layoutY="352.0" mnemonicParsing="false" onAction="#handleCancel" prefHeight="31.0" prefWidth="64.0" stylesheets="@../../stylesheets/CreatePostHighlight.css" text="Cancel">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Button>
+         <Label layoutX="-2.0" layoutY="14.0" prefWidth="39.0" text="Title">
+            <font>
+               <Font name="Bauhaus 93" size="18.0" />
+            </font>
+         </Label>
+         <Label layoutX="-2.0" layoutY="75.0" prefHeight="20.0" prefWidth="72.0" text="Audio">
+            <font>
+               <Font name="Bauhaus 93" size="18.0" />
+            </font>
+         </Label>
+         <TextArea fx:id="bodyArea" layoutY="166.0" prefHeight="177.0" prefWidth="321.0" />
+         <Label layoutX="1.0" layoutY="137.0" prefHeight="20.0" prefWidth="72.0" text="Body">
+            <font>
+               <Font name="Bauhaus 93" size="18.0" />
+            </font>
+         </Label>
+         <Button fx:id="uploadAudio" layoutX="-1.0" layoutY="104.0" mnemonicParsing="false" onMouseClicked="#handleChooseAudio" stylesheets="@../../stylesheets/buttonHighlight.css" text="Upload Audio" />
+         <Label fx:id="audioFileLabel" layoutX="98.0" layoutY="107.0" prefWidth="230.0" text="No audio selected" wrapText="true">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </Label>
+      </children>
+   </AnchorPane>
+</VBox>

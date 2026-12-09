@@ -1,0 +1,67 @@
+.button
+{
+    -fx-background-color : #90EE90;
+    -fx-background-radius : 100 100 100 100;
+}
+.button:hover
+{
+    -fx-background-color : #72E972;
+    -fx-background-radius : 100 100 100 100;
+}
+.button:pressed
+{
+    -fx-background-color : #4AE34A;
+    -fx-background-radius : 100 100 100 100;
+}
+#uploadAudio{
+    -fx-background-color : #90EE90;
+    -fx-background-radius : 5 5 5 5;
+}
+#uploadAudio:pressed{
+    -fx-background-color : #4AE34A;
+    -fx-background-radius : 5 5 5 5;
+}
+#uploadAudio:hover{
+   -fx-background-color : #90EE90;
+   -fx-background-radius : 5 5 5 5;
+}
+#bookmarkButton{
+    -fx-background-color : #800080;
+    -fx-background-radius : 100 100 100 100;
+    -fx-text-fill: #FFFFFF;
+}
+#bookmarkButton:pressed{
+    -fx-background-color : #2A0134;
+    -fx-background-radius : 100 100 100 100;
+}
+#bookmarkButton:hover{
+   -fx-background-color : #8D4584;
+   -fx-background-radius : 100 100 100 100;
+}
+#buttonClosePost{
+   -fx-background-color : #FF746C;
+   -fx-background-radius : 100 100 100 100;
+}
+#buttonClosePost:hover{
+   -fx-background-color : #FF4E44;
+   -fx-background-radius : 100 100 100 100;
+}
+#buttonClosePost:Pressed{
+   -fx-background-color : #FF281B  ;
+   -fx-background-radius : 100 100 100 100;
+}
+
+#logOut{
+   -fx-background-color : #90EE90;
+   -fx-background-radius : 10 10 10 10;
+}
+
+#logOut:hover{
+   -fx-background-color : #72E972;
+   -fx-background-radius : 10 10 10 10;
+}
+
+#logOut:pressed{
+   -fx-background-color : #4AE34A;
+   -fx-background-radius : 10 10 10 10;
+}

@@ -1,0 +1,84 @@
+.scroll-pane {
+    -fx-background-color: white;
+    -fx-background: white;
+    -fx-control-inner-background: white;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: white;
+}
+
+.scroll-pane .content {
+    -fx-background-color: white;
+}
+
+.scroll-pane .scroll-bar:vertical,
+.scroll-pane .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar .thumb {
+    -fx-background-color: #888888;
+    -fx-background-radius: 5em;
+}
+
+.scroll-pane .scroll-bar .thumb:hover {
+    -fx-background-color: #555555;
+}
+
+.scroll-pane .scroll-bar .track {
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 5em;
+}
+
+.scroll-pane .scroll-bar .increment-button,
+.scroll-pane .scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.scroll-pane .scroll-bar .increment-arrow,
+.scroll-pane .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.scroll-pane > .corner {
+    -fx-background-color: transparent;
+}
+
+/* TableView scrollbars */
+.table-view .scroll-bar:vertical,
+.table-view .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar .thumb {
+    -fx-background-color: #888888;
+    -fx-background-radius: 5em;
+}
+
+.table-view .scroll-bar .thumb:hover {
+    -fx-background-color: #555555;
+}
+
+.table-view .scroll-bar .track {
+    -fx-background-color: #f0f0f0;
+    -fx-background-radius: 5em;
+}
+
+.table-view .scroll-bar .increment-button,
+.table-view .scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-background-color: transparent;
+}
+
+.table-view .scroll-bar .increment-arrow,
+.table-view .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+.table-view .corner {
+    -fx-background-color: transparent;
+}

@@ -1,0 +1,23 @@
+# Maven build files
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java compiled files
+*.class
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local application data and credentials
+accounts.json
+
+/target/
+/runtime/
+/SafeSpace Application/runtime/

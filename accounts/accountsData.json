@@ -1,0 +1,17 @@
+[ {
+  "role" : "Uploader",
+  "username" : null,
+  "firstName" : "Jaye",
+  "lastName" : "Smith",
+  "email" : "jaye@gmail.com",
+  "password" : "123",
+  "displayName" : "Jaye Smith"
+}, {
+  "role" : "Student",
+  "username" : "StudentShell",
+  "firstName" : null,
+  "lastName" : null,
+  "email" : "student@gmail.com",
+  "password" : "123",
+  "displayName" : "StudentShell"
+} ]

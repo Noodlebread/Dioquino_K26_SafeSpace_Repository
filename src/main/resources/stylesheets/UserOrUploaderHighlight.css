@@ -1,0 +1,18 @@
+.button
+{
+    -fx-background-color :  #FFFFFF;
+    -fx-background-radius : 0 0 0 0;
+    -fx-border-color :  #D3D3D3
+}
+.button:hover
+{
+    -fx-background-color : #D3D3D3;
+    -fx-background-radius : 0 0 0 0;
+    -fx-border-color :  #D3D3D3
+}
+.button:pressed
+{
+    -fx-background-color : #A9A9A9;
+    -fx-background-radius : 0 0 0 0;
+    -fx-border-color :  #D3D3D3
+}

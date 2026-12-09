@@ -1,0 +1,45 @@
+/* Green buttons used to open feed cards. */
+.card-open-button {
+    -fx-background-color: #90EE90;
+    -fx-background-radius: 10;
+    -fx-border-color: #B8B8B8;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.card-open-button:hover {
+    -fx-background-color: #72E972;
+    -fx-background-radius: 10;
+    -fx-border-color: #A8A8A8;
+    -fx-border-radius: 10;
+}
+
+.card-open-button:pressed {
+    -fx-background-color: #4AE34A;
+    -fx-background-radius: 10;
+    -fx-border-color: #989898;
+    -fx-border-radius: 10;
+}
+
+/* Red remove-bookmark button, with the same subtle gray border. */
+.card-remove-button {
+    -fx-background-color: #F08080;
+    -fx-background-radius: 10;
+    -fx-border-color: #B8B8B8;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+}
+
+.card-remove-button:hover {
+    -fx-background-color: #E76A6A;
+    -fx-background-radius: 10;
+    -fx-border-color: #A8A8A8;
+    -fx-border-radius: 10;
+}
+
+.card-remove-button:pressed {
+    -fx-background-color: #D9534F;
+    -fx-background-radius: 10;
+    -fx-border-color: #989898;
+    -fx-border-radius: 10;
+}

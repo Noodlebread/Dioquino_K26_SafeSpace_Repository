@@ -1,0 +1,164 @@
+/* ==============================
+   SafeSpace Creator Dashboard Table
+   ============================== */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #D0D0D0;
+    -fx-border-width: 1px;
+    -fx-background-radius: 6px;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #B7E4B7;
+}
+
+.table-view .column-header {
+    -fx-background-color: #B7E4B7;
+    -fx-border-color: #D0D0D0;
+    -fx-border-width: 0 0 1px 1px;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+
+
+/* Rows and cells */
+.table-view .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+    -fx-cell-size: 36px;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: #FAFAFA;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #F1F8F1;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #C8E6C9;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #333333;
+    -fx-padding: 7px 9px;
+    -fx-border-color: #E8E8E8;
+    -fx-border-width: 0 1px 1px 0;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #1B5E20;
+}
+
+/* Empty table placeholder */
+.table-view .placeholder .label {
+    -fx-text-fill: #888888;
+}
+
+/* =========================
+   TABLE SCROLLBARS
+   ========================= */
+
+/* Vertical scrollbar */
+.table-view .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 12px;
+    -fx-min-width: 12px;
+    -fx-max-width: 12px;
+    -fx-opacity: 1;
+}
+
+/* Horizontal scrollbar */
+.table-view .scroll-bar:horizontal {
+    -fx-background-color: transparent;
+    -fx-pref-height: 12px;
+    -fx-min-height: 12px;
+    -fx-max-height: 12px;
+    -fx-opacity: 1;
+}
+
+/* Thumb */
+.table-view .scroll-bar .thumb {
+    -fx-background-color: #888888;
+    -fx-background-radius: 5em;
+    -fx-background-insets: 2;
+}
+
+.table-view .scroll-bar .thumb:hover {
+    -fx-background-color: #555555;
+}
+
+/* Track */
+.table-view .scroll-bar .track {
+    -fx-background-color: #F0F0F0;
+    -fx-background-radius: 5em;
+}
+
+/* Buttons */
+.table-view .scroll-bar .increment-button,
+.table-view .scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-min-width: 0;
+    -fx-min-height: 0;
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+    -fx-max-width: 0;
+    -fx-max-height: 0;
+}
+
+/* Arrows */
+.table-view .scroll-bar .increment-arrow,
+.table-view .scroll-bar .decrement-arrow {
+    -fx-shape: " ";
+    -fx-padding: 0;
+}
+
+/* Corner */
+.table-view .corner {
+    -fx-background-color: transparent;
+}
+
+/* Edit Button */
+.edit-button {
+    -fx-background-color: #FFD966;
+    -fx-border-color: #B8B8B8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.edit-button:hover {
+    -fx-background-color: #FFCC33;
+}
+
+.edit-button:pressed {
+    -fx-background-color: #F0B800;
+}
+
+
+/* Delete Button */
+.delete-button {
+    -fx-background-color: #F08080;
+    -fx-border-color: #B8B8B8;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.delete-button:hover {
+    -fx-background-color: #E06666;
+}
+
+.delete-button:pressed {
+    -fx-background-color: #CC4444;
+}
